@@ -1,0 +1,1083 @@
+@import "tailwindcss";
+
+
+
+
+
+.All-Dashboard-Section,
+.All-Content-Dash {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.The-Section-Rev {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    display: flex;
+    overflow-x: hidden;
+    justify-content: flex-start;
+}
+
+.The-Container-Rev {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 0 3vw;
+    margin-top: 7vw;
+    box-sizing: border-box;
+    /* background-color: rgb(249, 247, 224); */
+}
+
+
+
+.The-All-In-Container-Rev {
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+}
+
+
+
+
+/* TOP TEXT */
+
+
+.The-All-Div-Top-Rev {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Div-Top-Text-Rev {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.The-Title-Text-Rev {
+    color: var(--text-primary);
+    letter-spacing: 1px;
+    text-shadow: 0 2px 10px #3fe56c33;
+    font-size: 2.5vw;
+    font-weight: bold;
+}
+
+
+.The-Desc-Text-Rev {
+    color: var(--text-secondary);
+    font-size: 1vw;
+    line-height: 1.6;
+}
+
+
+/* THE BUTTON */
+
+
+.The-Button-Download-Rev {
+    background-color: #201F1F !important;
+    color: #00FF7F !important;
+    border: solid 1px #00FF7F !important;
+    padding: 1.3vw;
+    box-shadow: 0 0 6px #00FF7F !important;
+}
+
+.The-Button-Download-Rev:hover {
+    transform: translateY(-10px);
+    box-shadow: 1px 5px 2px #00FF7F !important;
+}
+
+
+.The-Div-Button-rev {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+
+
+
+/* THE BOX */
+
+
+
+.All-Div-Box-Rev {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5vw;
+    margin-bottom: 1vw;
+    display: grid;
+
+}
+
+
+.The-Div-Text-Box-Rev {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 0 var(--accent-primary);
+    border-radius: .5vw;
+    flex-direction: column;
+    gap: .8vw;
+    padding: 2vw;
+    transition: all .3s;
+    display: flex;
+
+}
+
+.The-Div-Text-Box-Rev:hover {
+    box-shadow: 5px 5px 10px var(--shadow-accent);
+    transform: translateY(-5px)
+}
+
+
+
+.The-Box-Title-Text-Rev {
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    font-size: .9vw;
+    font-weight: 500;
+}
+
+
+.The-Price-Rev {
+    color: var(--accent-primary);
+    word-break: break-all;
+    font-size: 2vw;
+    font-weight: bold;
+}
+
+
+.The-Cir-Rev {
+    width: .5vw;
+    height: .5vw;
+    color: var(--accent-primary);
+    box-shadow: 0 0 10px var(--shadow-accent);
+    background-color: var(--accent-primary);
+    border-radius: 5vw;
+}
+
+
+/* DOWNLOAD BUTTON */
+
+.The-All-Div-Top-Rev {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5vw;
+    flex-wrap: wrap;
+    gap: 1vw;
+}
+
+.The-Button-Download-Rev {
+    background-color: var(--accent-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    color: #000 !important;
+    font-weight: bold;
+    font-size: .85vw;
+    padding: .7vw 1.5vw;
+    border-radius: .5vw;
+    cursor: pointer;
+    transition: all .2s;
+    display: flex;
+    align-items: center;
+    gap: .6vw;
+    box-shadow: 0 0 10px var(--shadow-accent);
+}
+
+.The-Button-Download-Rev:hover {
+    background-color: #2ec25a;
+    box-shadow: 0 0 20px var(--shadow-accent);
+    transform: translateY(-2px);
+}
+
+.The-Div-Button-rev {
+    display: flex;
+    align-items: center;
+    gap: .5vw;
+}
+
+.The-Div-Button-rev div {
+    display: flex;
+    align-items: center;
+}
+
+
+.The-Div-Cir-Box-Rev {
+    align-items: center;
+    gap: .6vw;
+    display: flex;
+}
+
+
+.The-Desc-Box-Rev {
+    color: var(--text-muted);
+    font-size: 1vw;
+}
+
+
+
+
+
+
+/* CHART CONTROLS (DatePicker + Tabs) */
+
+.The-Chart-Controls-Rev {
+    display: flex;
+    align-items: center;
+    gap: 1.5vw;
+    flex-wrap: wrap;
+}
+
+.The-Chart-DatePicker-Rev {
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: .6vw 1vw;
+    border-radius: .4vw;
+    font-size: .85vw;
+    font-family: inherit;
+}
+
+.The-Chart-DatePicker-Rev::-webkit-calendar-picker-indicator {
+    filter: invert(0.5);
+    cursor: pointer;
+}
+
+
+
+
+
+
+.The-Section-Rev-Mb {
+    display: none;
+}
+
+
+
+
+/* CHART SECTION */
+
+.The-Chart-Section-Rev {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: .8vw;
+    padding: 2vw;
+    margin-top: 2vw;
+    box-shadow: 0 2px 0 var(--accent-primary);
+    transition: all .3s;
+    margin-bottom: 2vw;
+}
+
+.The-Chart-Section-Rev:hover {
+    box-shadow: 5px 5px 15px var(--shadow-accent);
+    transform: translateY(-3px);
+}
+
+.The-Chart-Header-Rev {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2vw;
+    flex-wrap: wrap;
+    gap: 1vw;
+}
+
+.The-Chart-Title-Rev {
+    color: var(--text-primary);
+    font-size: 1.3vw;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.The-Chart-Tabs-Rev {
+    display: flex;
+    gap: .4vw;
+    background: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: .6vw;
+    padding: .2vw;
+}
+
+.The-Chart-Tab-Rev {
+    color: var(--text-muted);
+    font-size: .85vw;
+    font-weight: 500;
+    padding: .6vw 1.2vw;
+    border-radius: .4vw;
+    cursor: pointer;
+    transition: all .2s;
+    white-space: nowrap;
+}
+
+.The-Chart-Tab-Rev.active {
+    background-color: var(--accent-primary);
+    color: #000;
+    box-shadow: 0 0 10px var(--shadow-accent);
+}
+
+.The-Chart-Tab-Rev:not(.active):hover {
+    color: var(--accent-primary);
+    background-color: rgba(63, 229, 108, 0.1);
+}
+
+.The-Chart-Canvas-Rev {
+    width: 100%;
+    min-height: 35vw;
+    position: relative;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.The-Chart-Svg-Rev {
+    height: 100%;
+    display: block;
+}
+
+.The-Chart-Canvas-Rev::-webkit-scrollbar {
+    height: 8px;
+}
+
+.The-Chart-Canvas-Rev::-webkit-scrollbar-track {
+    background: rgba(46, 194, 90, 0.15);
+}
+
+.The-Chart-Canvas-Rev::-webkit-scrollbar-thumb {
+    background: #2ec25a;
+    border-radius: 4px;
+}
+
+.The-Chart-Canvas-Rev::-webkit-scrollbar-thumb:hover {
+    background: #27ae60;
+}
+
+.The-Chart-Axis-X-Rev text,
+.The-Chart-Axis-Y-Rev text {
+    fill: var(--text-muted);
+    font-size: .75vw;
+    font-family: inherit;
+}
+
+.The-Chart-Axis-Line-Rev {
+    stroke: var(--border-color);
+    stroke-width: 1;
+}
+
+.The-Chart-Grid-Rev {
+    stroke: rgba(63, 229, 108, 0.1);
+    stroke-width: 1;
+    stroke-dasharray: 4, 4;
+}
+
+.The-Chart-Line-Rev {
+    fill: none;
+    stroke: var(--accent-primary);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.The-Chart-Area-Rev {
+    fill: url(#gradientArea);
+    opacity: 0.15;
+}
+
+.The-Chart-Bars-Rev {
+    fill: var(--accent-primary);
+    opacity: 0.6;
+}
+
+.The-Chart-Dot-Rev {
+    fill: var(--accent-primary);
+    stroke: #000;
+    stroke-width: 1.5;
+}
+
+.The-Chart-Tooltip-Rev {
+    position: absolute;
+    z-index: 20;
+    pointer-events: none;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: .6vw;
+    padding: .4vw .8vw;
+    font-size: .8vw;
+    color: var(--text-primary);
+    box-shadow: 0 4px 12px var(--shadow-accent);
+    white-space: nowrap;
+}
+
+.The-Tooltip-Label-Rev {
+    color: var(--text-muted);
+    font-size: .75vw;
+    margin-bottom: .2vw;
+}
+
+.The-Tooltip-Value-Rev {
+    color: var(--accent-primary);
+    font-weight: bold;
+    font-size: 1vw;
+}
+
+.The-Price-Above-Rev {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-end;
+    gap: .6vw;
+    margin-bottom: 1.5vw;
+}
+
+.The-Price-Above-Label-Rev {
+    color: var(--text-muted);
+    font-size: .85vw;
+}
+
+.The-Price-Above-Value-Rev {
+    color: var(--accent-primary);
+    font-weight: bold;
+    font-size: 1.8vw;
+}
+
+.The-Price-Below-Rev {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: .6vw;
+    margin-top: 2vw;
+    border-top: 1px solid var(--border-color);
+    padding-top: 1.5vw;
+}
+
+.The-Price-Below-Label-Rev {
+    color: var(--text-muted);
+    font-size: .85vw;
+    text-transform: uppercase;
+}
+
+.The-Price-Below-Value-Rev {
+    color: var(--accent-primary);
+    font-weight: bold;
+    font-size: 1.8vw;
+}
+
+.The-Peak-Card-Rev {
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: .6vw;
+    padding: 1.2vw 1.6vw;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 20px rgba(63, 229, 108, 0.2);
+    animation: fadeIn .3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.The-Peak-Label-Rev {
+    color: var(--text-muted);
+    font-size: .75vw;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    margin-bottom: .4vw;
+    display: flex;
+    align-items: center;
+    gap: .4vw;
+}
+
+.The-Peak-Label-Rev span {
+    width: .5vw;
+    height: .5vw;
+    background: var(--accent-primary);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--shadow-accent);
+}
+
+.The-Peak-Value-Rev {
+    color: var(--accent-primary);
+    font-size: 1.8vw;
+    font-weight: bold;
+    margin-bottom: .3vw;
+}
+
+.The-Peak-Sub-Rev {
+    color: var(--text-secondary);
+    font-size: .85vw;
+}
+
+.The-Chart-Info-Rev {
+    display: flex;
+    align-items: center;
+    gap: .8vw;
+    margin-top: 1vw;
+    color: var(--text-muted);
+    font-size: .8vw;
+}
+
+.The-Chart-Dot-Legend-Rev {
+    width: .6vw;
+    height: .6vw;
+    background: var(--accent-primary);
+    border-radius: 50%;
+    box-shadow: 0 0 6px var(--shadow-accent);
+}
+
+
+
+
+/* DOWNLOAD MODAL - Desktop */
+.The-Download-Modal-Rev {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1vw;
+    padding: 3vw 2vw;
+    text-align: center;
+    width: 90%;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 1vw;
+    box-shadow: 0 0 30px var(--shadow-accent);
+}
+
+.The-Download-Modal-Title-Rev {
+    color: var(--text-primary);
+    font-size: 1.6vw;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.The-Download-Modal-Desc-Rev {
+    color: var(--text-muted);
+    font-size: 1vw;
+    margin-bottom: 1vw;
+    line-height: 1.5;
+}
+
+.The-Download-Modal-Buttons-Rev {
+    display: flex;
+    flex-direction: row;
+    gap: 1vw;
+    width: 100%;
+}
+
+.The-Download-Modal-Btn-Rev {
+    flex: 1;
+    padding: 1vw 1.5vw;
+    font-size: 1vw;
+    font-weight: bold;
+    border-radius: 0.6vw;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6vw;
+    cursor: pointer;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.The-Download-Modal-Btn-Rev:hover {
+    background-color: rgba(63, 229, 108, 0.1);
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+    box-shadow: 0 0 15px rgba(63, 229, 108, 0.3);
+    transform: translateY(-2px);
+}
+
+.The-Download-Modal-Btn-Pdf-Rev {
+    background-color: var(--accent-primary);
+    border: 1px solid var(--border-color);
+    color: #000;
+}
+
+.The-Download-Modal-Btn-Pdf-Rev:hover {
+    background-color: #27ae60;
+    box-shadow: 0 0 20px var(--shadow-accent);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+
+
+    .The-Section-Rev {
+        display: none !important;
+    }
+
+    .Sider-Desktop-Wrap {
+        display: none !important;
+    }
+
+
+    .The-Section-Rev-Mb {
+        display: block;
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+
+
+    .The-Container-Rev-Mb {
+        width: 100vw;
+        margin-top: 10vw;
+        padding: 5vw;
+    }
+
+
+    .The-All-In-Container-Rev-Mb {
+        display: flex;
+        flex-direction: column;
+        gap: 10vw;
+    }
+
+
+    .Div-Top-Text-Rev-Mb {
+        display: flex;
+        flex-direction: column;
+        gap: 1vw;
+    }
+
+
+    .The-Title-Text-Rev-Mb {
+        color: var(--text-primary);
+        font-size: 8vw;
+        font-weight: bold;
+    }
+
+
+    .The-Desc-Text-Rev-Mb {
+        color: var(--text-secondary);
+        font-size: 4vw;
+    }
+
+
+
+
+
+
+    .The-Download-Modal-Rev {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1vw;
+        padding: 3vw 2vw;
+        text-align: center;
+        position: relative;
+        width:max-content;
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 1vw;
+        box-shadow: 0 0 30px var(--shadow-accent);
+    }
+
+
+    
+
+
+
+
+
+
+    .The-Button-Download-Rev-Mb {
+        background-color: var(--accent-primary) !important;
+        border: 1px solid var(--border-color) !important;
+        color: #000 !important;
+        box-shadow: 0 0 6px #00FF7F !important;
+        padding: 3vw;
+    }
+
+    .The-Div-Button-rev-Mb {
+        display: flex;
+        align-items: center;
+        gap: 2vw;
+    }
+
+
+
+
+
+
+
+
+    /* THE BOX */
+
+    .The-All-Div-Box-Rev-Mb {
+        display: flex;
+        flex-direction: column;
+        gap: 2vw;
+    }
+
+    .The-Div-Text-Box-Rev-Mb {
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-color);
+        box-shadow: 0 2px 0 var(--accent-primary);
+        border-radius: 1vw;
+        flex-direction: column;
+        gap: 4vw;
+        padding: 5vw;
+        transition: all .3s;
+        display: flex;
+        margin-bottom: 6vw;
+    }
+
+    .The-Div-Text-Box-Rev-Mb:hover {
+        box-shadow: 5px 5px 10px var(--shadow-accent);
+        transform: translateY(-5px)
+    }
+
+
+    .The-Div-Top-Box-Rev-Mb {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+
+    .The-Box-Title-Text-Rev-Mb {
+        color: var(--text-secondary);
+        text-transform: uppercase;
+        letter-spacing: .5px;
+        font-size: 3vw;
+        font-weight: 500;
+    }
+
+
+    .The-Price-Rev-Mb {
+        color: var(--accent-primary);
+        font-size: 7vw;
+        font-weight: bold;
+    }
+
+
+    .The-Chart-Icon-Rev-Mb {
+
+        color: var(--bg-secondary);
+        background-color: var(--accent-primary);
+        box-shadow: 0 0 px var(--accent-primary);
+        border-radius: 1vw;
+        padding: 1vw;
+        font-size: 6vw;
+        animation: 3s linear infinite ChartIcon;
+
+    }
+
+
+    @keyframes ChartIcon {
+
+        0% {
+            box-shadow: 0 0 px var(--accent-primary);
+        }
+
+        50% {
+            box-shadow: 10 10 px var(--accent-primary);
+        }
+
+
+        100% {
+            box-shadow: 0 0 px var(--accent-primary);
+        }
+
+
+    }
+
+
+
+
+    .The-Div-Cir-Box-Rev-Mb {
+        background-color: var(--bg-tertiary);
+        border: solid 1px var(--border-color);
+        display: flex;
+        align-items: center;
+        gap: 3vw;
+        padding: 2vw;
+        font-size: 4vw;
+    }
+
+
+    .The-Cir-Rev-Mb {
+        color: var(--accent-primary);
+        background-color: var(--accent-primary);
+        width: 2vw;
+        height: 2vw;
+        box-shadow: 0 0 10px var(--accent-primary);
+        border-radius: 1vw;
+    }
+
+
+
+    .The-Desc-Box-Rev-Mb {
+        color: white;
+    }
+
+
+
+
+
+
+
+    /* MOBILE CHART SECTION */
+
+    .The-Chart-Section-Rev-Mb {
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: .8vw;
+        padding: 4vw;
+        margin-top: 4vw;
+        box-shadow: 0 2px 0 var(--accent-primary);
+        margin-bottom: 4vw;
+    }
+
+    .The-Chart-Header-Rev-Mb {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 4vw;
+        flex-wrap: wrap;
+        gap: 3vw;
+    }
+
+    .The-Chart-Title-Rev-Mb {
+        color: var(--text-primary);
+        font-size: 5vw;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    .The-Chart-Controls-Rev-Mb {
+        display: flex;
+        align-items: center;
+        gap: 3vw;
+        flex-wrap: wrap;
+    }
+
+    .The-Chart-Tabs-Rev-Mb {
+        display: flex;
+        gap: 1vw;
+        background: var(--input-bg);
+        border: 1px solid var(--border-color);
+        border-radius: .8vw;
+        padding: 1vw;
+    }
+
+    .The-Chart-Tab-Rev-Mb {
+        color: var(--text-muted);
+        font-size: 3.5vw;
+        font-weight: 500;
+        padding: 1.5vw 3vw;
+        border-radius: .6vw;
+        cursor: pointer;
+        transition: all .2s;
+        white-space: nowrap;
+    }
+
+    .The-Chart-Tab-Rev-Mb.active {
+        background-color: var(--accent-primary);
+        color: #000;
+        box-shadow: 0 0 10px var(--shadow-accent);
+    }
+
+    .The-Chart-Tab-Rev-Mb:not(.active):hover {
+        color: var(--accent-primary);
+        background-color: rgba(63, 229, 108, 0.1);
+    }
+
+    .The-Chart-Canvas-Rev-Mb {
+        width: 100%;
+        min-height: 70vw;
+        position: relative;
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+
+    .The-Chart-Svg-Rev-Mb {
+        height: 100%;
+        display: block;
+    }
+
+    .The-Chart-Canvas-Rev-Mb::-webkit-scrollbar {
+        height: 8px;
+    }
+
+    .The-Chart-Canvas-Rev-Mb::-webkit-scrollbar-track {
+        background: rgba(46, 194, 90, 0.15);
+    }
+
+    .The-Chart-Canvas-Rev-Mb::-webkit-scrollbar-thumb {
+        background: #2ec25a;
+        border-radius: 4px;
+    }
+
+    .The-Chart-Canvas-Rev-Mb::-webkit-scrollbar-thumb:hover {
+        background: #27ae60;
+    }
+
+    .The-Chart-Axis-X-Rev-Mb text,
+    .The-Chart-Axis-Y-Rev-Mb text {
+        fill: var(--text-muted);
+        font-size: 3vw;
+        font-family: inherit;
+    }
+
+    .The-Chart-Axis-Line-Rev-Mb {
+        stroke: var(--border-color);
+        stroke-width: 1;
+    }
+
+    .The-Chart-Grid-Rev-Mb {
+        stroke: rgba(63, 229, 108, 0.1);
+        stroke-width: 1;
+        stroke-dasharray: 4, 4;
+    }
+
+    .The-Chart-Line-Rev-Mb {
+        fill: none;
+        stroke: var(--accent-primary);
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+
+    .The-Chart-Area-Rev-Mb {
+        fill: url(#gradientAreaMb);
+        opacity: 0.15;
+    }
+
+    .The-Chart-Bars-Rev-Mb {
+        fill: var(--accent-primary);
+        opacity: 0.6;
+    }
+
+    .The-Chart-Dot-Rev-Mb {
+        fill: var(--accent-primary);
+        stroke: #000;
+        stroke-width: 1.5;
+        cursor: pointer;
+    }
+
+    .The-Chart-Tooltip-Rev-Mb {
+        position: absolute;
+        z-index: 20;
+        pointer-events: none;
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: .8vw;
+        padding: .8vw 1.5vw;
+        font-size: 3.5vw;
+        color: var(--text-primary);
+        box-shadow: 0 4px 12px var(--shadow-accent);
+        white-space: nowrap;
+    }
+
+    .The-Tooltip-Label-Rev-Mb {
+        color: var(--text-muted);
+        font-size: 2.5vw;
+        margin-bottom: .4vw;
+    }
+
+    .The-Tooltip-Value-Rev-Mb {
+        color: var(--accent-primary);
+        font-weight: bold;
+        font-size: 4vw;
+    }
+
+    .The-Peak-Card-Rev-Mb {
+        background: var(--bg-tertiary);
+        border: 1px solid var(--border-color);
+        border-radius: .8vw;
+        padding: 2vw 3vw;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 20px rgba(63, 229, 108, 0.2);
+        animation: fadeIn .3s ease;
+        margin-top: 4vw;
+    }
+
+    .The-Peak-Label-Rev-Mb {
+        color: var(--text-muted);
+        font-size: 3vw;
+        text-transform: uppercase;
+        letter-spacing: .5px;
+        margin-bottom: 1vw;
+        display: flex;
+        align-items: center;
+        gap: .8vw;
+    }
+
+    .The-Peak-Label-Rev-Mb span {
+        width: 1vw;
+        height: 1vw;
+        background: var(--accent-primary);
+        border-radius: 50%;
+        box-shadow: 0 0 8px var(--shadow-accent);
+    }
+
+    .The-Peak-Value-Rev-Mb {
+        color: var(--accent-primary);
+        font-size: 8vw;
+        font-weight: bold;
+        margin-bottom: 1vw;
+    }
+
+    .The-Peak-Sub-Rev-Mb {
+        color: var(--text-secondary);
+        font-size: 3.5vw;
+    }
+
+    .The-Chart-Info-Rev-Mb {
+        display: flex;
+        align-items: center;
+        gap: 2vw;
+        margin-top: 3vw;
+        color: var(--text-muted);
+        font-size: 3vw;
+    }
+
+    .The-Chart-Dot-Legend-Rev-Mb {
+        width: 1.5vw;
+        height: 1.5vw;
+        background: var(--accent-primary);
+        border-radius: 50%;
+        box-shadow: 0 0 6px var(--shadow-accent);
+    }
+
+    /* DOWNLOAD MODAL - Desktop */
+    .The-Download-Modal-Rev {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2vw;
+        padding: 3vw;
+        text-align: center;
+    }
+
+    .The-Download-Modal-Title-Rev {
+        color: var(--text-primary);
+        font-size: 5vw;
+        font-weight: bold;
+    }
+
+    .The-Download-Modal-Desc-Rev {
+        font-size: 4vw;
+        margin-bottom: 6vw;
+    }
+
+    .The-Download-Modal-Buttons-Rev {
+        flex-direction: column;
+        gap: 3vw;
+    }
+
+    .The-Download-Modal-Btn-Rev {
+        padding: 3vw;
+        font-size: 4.5vw;
+        border-radius: 1vw;
+        gap: 2vw;
+    }
+}

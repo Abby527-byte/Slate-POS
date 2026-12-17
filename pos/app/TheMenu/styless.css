@@ -1,0 +1,1140 @@
+@import "tailwindcss";
+
+
+
+
+
+.The-Section-Menu {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+
+.The-Container-Menu {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 2vw;
+    margin-top: 7vw;
+    box-sizing: border-box;
+    margin-bottom: 3vw;
+}
+
+.The-In-Container-Menu {
+    display: flex;
+    flex-direction: column;
+    gap: 3vw;
+    max-width: 100%;
+}
+
+.The-Title-Menu {
+    font-weight: bold;
+    font-size: 3vw;
+    color: var(--text-primary);
+}
+
+.The-Desc-Menu {
+    color: var(--text-secondary);
+    font-size: 1vw;
+}
+
+
+
+/* BOX */
+
+
+.The-Add-Box-Menu {
+    width: 100%;
+    height: 18vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-card);
+    border-width: 2px;
+    border-style: dashed;
+    border-color: var(--border-color);
+    border-radius: 1vw;
+    gap: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.Add-New-item-text{
+    font-size: 1.2vw;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+
+
+.The-Add-Box-Menu:hover {
+    box-shadow: 0 10px 10px var(--shadow-accent);
+    transform: translateY(-3px);
+}
+
+
+.The-Plus-Button-Add-Menu {
+    background-color: var(--input-bg);
+    color: var(--accent-primary);
+    border: solid 1px var(--border-color);
+    box-shadow: 0 0 10px var(--shadow-accent) !important;
+    transition: all 0.3s ease;
+
+}
+
+
+.The-Plus-Button-Add-Menu.ant-btn:hover {
+    transform: translateY(-5px);
+    background-color: var(--input-bg) !important;
+    color: var(--accent-primary) !important;
+    border: solid 1px var(--border-color) !important;
+    box-shadow: 0 0 25px var(--shadow-accent) !important;
+}
+
+
+
+
+
+
+
+
+
+
+/* 3 MENU BOX */
+
+
+
+.All-Div-3-Box-Menu {
+    display: flex;
+    align-items: center;
+    gap: 3vw;
+}
+
+
+.Menu-Box {
+    background-color: var(--bg-card);
+    display: flex;
+    color: var(--text-primary);
+    width: 24vw;
+    align-items: center;
+    padding: 1vw 1.6vw;
+    border-radius: 1.3vw;
+    justify-content: space-between;
+    border: solid 1px var(--border-color);
+    transition: all 0.3s ease;
+
+}
+
+.Menu-Box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 10px var(--shadow-accent);
+
+}
+
+
+.Div-Text-Box {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: initial;
+    gap: 0.5vw;
+
+}
+
+
+.Header-box-Menu {
+    color: var(--text-tertiary);
+    font-size: 1.3vw;
+}
+
+
+.The-number-Box {
+    font-size: 3vw;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.The-Item-Menu-Text {
+    color: var(--text-tertiary);
+    font-size: 1vw;
+}
+
+.The-Desc-Box {
+    color: var(--accent-primary);
+    letter-spacing: 1px;
+    font-size: 1vw;
+}
+
+.The-Food-Drink-Desc {
+    color: var(--accent-primary);
+    background-color: var(--accent-bg);
+    border: solid 1px var(--accent-primary);
+    padding: 0.3vw;
+    border-radius: 0.5vw;
+    font-size: 1vw;
+}
+
+.The-Icon-Box {
+    color: var(--accent-primary);
+    background-color: var(--accent-bg);
+    border: solid 1px var(--accent-primary);
+    border-radius: 5vw;
+    padding: 0.5vw;
+    box-shadow: 0 0 5px var(--shadow-accent);
+
+}
+
+
+
+
+
+
+
+
+/* MODAL PART(menu) */
+
+.The-Modal-Form-Menu .ant-modal-content {
+    background-color: var(--bg-card) !important;
+    color: var(--text-primary) !important;
+    padding: 2vw;
+}
+
+.Div-Top-Modal-Menu {
+    display: flex;
+    align-items: center;
+    gap: 0.8vw;
+    color: var(--text-primary);
+}
+
+
+.The-Desc-form {
+    font-size: 1vw;
+    color: var(--text-muted);
+    margin-top: 0.5vw;
+}
+
+.The-Title-Menus {
+    color: var(--text-primary);
+    font-size: 1vw;
+}
+
+/* Image Upload Section */
+.Image-Upload-Container {
+    width: 100%;
+}
+
+.Upload-Area {
+    width: 100%;
+}
+
+.Upload-Box {
+    background-color: var(--input-bg);
+    border: 2px dashed var(--border-color);
+    border-radius: 0.8vw;
+    padding: 2.5vw;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.Upload-Box:hover {
+    border-color: var(--accent-primary);
+    background-color: var(--input-bg);
+    box-shadow: 0 0 15px var(--shadow-accent);
+}
+
+.Image-Preview-Container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+}
+
+.Image-Preview {
+    width: 100%;
+    height: 20vw;
+    object-fit: cover;
+    border-radius: 0.8vw;
+    border: 2px solid var(--border-color);
+}
+
+.Remove-Image-Btn {
+    background-color: #7f1d1d !important;
+    color: white !important;
+    border: 1px solid #991b1b !important;
+    font-size: 0.9vw;
+    padding: 0.7vw 1.5vw;
+    height: auto;
+    font-weight: bold;
+}
+
+.Remove-Image-Btn:hover {
+    background-color: #991b1b !important;
+    border-color: #b91c1c !important;
+    transform: translateY(-2px);
+}
+
+/* Category Buttons */
+.Category-Buttons-Menu {
+    display: flex;
+    gap: 1vw;
+}
+
+.Category-Btn-Menu {
+    flex: 1;
+    background-color: var(--input-bg) !important;
+    color: var(--text-tertiary) !important;
+    border: 1px solid var(--border-color) !important;
+    font-size: 1vw;
+    padding: 0.8vw;
+    height: auto;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.Category-Btn-Menu:hover {
+    background-color: var(--accent-bg) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--accent-primary) !important;
+    transform: translateY(-2px);
+}
+
+.Category-Btn-Menu.active {
+    background-color: var(--accent-primary) !important;
+    color: black !important;
+    border-color: var(--accent-primary) !important;
+    box-shadow: 0 0 15px var(--shadow-accent);
+}
+
+/* Modal Action Buttons */
+.Modal-Action-Buttons-Menu {
+    display: flex;
+    gap: 1vw;
+    margin-top: 2vw;
+}
+
+.Modal-Cancel-Btn-Menu {
+    flex: 1;
+    background-color: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    font-size: 1vw;
+    padding: 1vw;
+    height: auto;
+    font-weight: bold;
+}
+
+.Modal-Cancel-Btn-Menu:hover {
+    background-color: var(--bg-secondary) !important;
+    transform: translateY(-2px);
+}
+
+.Modal-Submit-Btn-Menu {
+    flex: 1;
+    background-color: var(--accent-primary) !important;
+    color: black !important;
+    border: 1px solid var(--accent-primary) !important;
+    font-size: 1vw;
+    padding: 1vw;
+    height: auto;
+    font-weight: bold;
+    box-shadow: 0 0 10px var(--shadow-accent) !important;
+}
+
+.Modal-Submit-Btn-Menu:hover {
+    background-color: var(--accent-primary-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px var(--shadow-accent) !important;
+}
+
+/* Ant Design Input Overrides for Modal */
+.The-Modal-Form-Menu .ant-input {
+    background-color: var(--input-bg) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--input-border) !important;
+}
+
+.The-Modal-Form-Menu .ant-input:hover,
+.The-Modal-Form-Menu .ant-input:focus {
+    border-color: var(--accent-primary) !important;
+    box-shadow: 0 0 5px var(--shadow-accent) !important;
+}
+
+.The-Modal-Form-Menu .ant-input::placeholder {
+    color: var(--text-muted) !important;
+}
+
+.The-Modal-Form-Menu .ant-form-item-label>label {
+    color: var(--text-primary) !important;
+}
+
+
+/* Menu Grid Container */
+.Menu-Grid-Container {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1vw;
+}
+
+/* Menu Card */
+
+.Menu-Card {
+    min-width: 0;
+    background: linear-gradient(145deg, var(--bg-card-gradient-start), var(--bg-card-gradient-end));
+    border: 1px solid var(--border-color);
+    border-radius: 1vw;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.Menu-Card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px var(--shadow-accent);
+    border-color: var(--accent-primary);
+}
+
+/* Menu Card Image */
+.Menu-Card-Image {
+    width: 100%;
+    height: 12vw;
+    background: var(--input-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.Menu-Card-Image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.Menu-Card-No-Image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5vw;
+    color: var(--text-muted);
+    font-size: 1vw;
+}
+
+.Menu-Card-No-Image .anticon {
+    font-size: 3vw;
+    color: var(--border-color);
+}
+
+/* Menu Card Content */
+.Menu-Card-Content {
+    padding: 1.5vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+    flex: 1;
+}
+
+.Menu-Card-Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5vw;
+}
+
+.Menu-Card-Name {
+    font-size: 1.2vw;
+    font-weight: bold;
+    color: var(--text-primary);
+    flex: 1;
+    line-height: 1.3;
+}
+
+.Menu-Card-Category {
+    font-size: 0.7vw;
+    padding: 0.3vw 0.8vw;
+    border-radius: 0.5vw;
+    font-weight: bold;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.Menu-Card-Category.food {
+    background: var(--accent-bg);
+    color: var(--accent-primary);
+    border: 1px solid var(--accent-primary);
+}
+
+.Menu-Card-Category.drink {
+    background: rgba(59, 130, 246, 0.12);
+    color: #3B82F6;
+    border: 1px solid #3B82F6;
+}
+
+.Menu-Card-Price {
+    font-size: 1.5vw;
+    font-weight: bold;
+    color: var(--accent-primary);
+    margin-top: auto;
+}
+
+/* Menu Card Actions */
+.Menu-Card-Actions {
+    display: flex;
+    gap: 0.8vw;
+    margin-top: 1vw;
+}
+
+.Menu-Edit-Btn {
+    flex: 1;
+    background-color: var(--accent-primary) !important;
+    color: black !important;
+    border: 1px solid var(--accent-primary) !important;
+    font-size: 0.9vw;
+    padding: 0.6vw;
+    height: auto;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.Menu-Edit-Btn:hover {
+    background-color: var(--accent-primary-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px var(--shadow-accent);
+}
+
+.Menu-Delete-Btn {
+    flex: 1;
+    background-color: #7f1d1d !important;
+    color: white !important;
+    border: 1px solid #991b1b !important;
+    font-size: 0.9vw;
+    padding: 0.6vw;
+    height: auto;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.Menu-Delete-Btn:hover {
+    background-color: #991b1b !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(239, 68, 68, 0.4);
+}
+
+/* Empty State */
+.Menu-Empty-State {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 4vw;
+    color: var(--text-muted);
+}
+
+.Menu-Empty-State .anticon {
+    font-size: 5vw;
+    margin-bottom: 1vw;
+    color: var(--border-color);
+}
+
+.Menu-Empty-State h3 {
+    font-size: 1.5vw;
+    color: var(--text-tertiary);
+    margin-bottom: 0.5vw;
+}
+
+.Menu-Empty-State p {
+    font-size: 1vw;
+    color: var(--text-muted);
+}
+
+
+
+
+
+.The-Menu-Section-Mb {
+    display: none;
+}
+
+
+
+
+
+/* MOBILE VERSION */
+
+@media (max-width: 768px) {
+
+    .Sider-Desktop-Wrap {
+        display: none;
+    }
+
+
+    .The-Section-Menu {
+        display: none !important;
+    }
+
+
+    .The-Menu-Section-Mb {
+        width: 100%;
+        overflow-x: hidden;
+        display: flex;
+        justify-content: center;
+    }
+
+
+    .The-Container-Menu-Mb {
+        width: 100vw;
+        padding: 5vw;
+        margin-top: 10vw;
+    }
+
+
+    .The-All-In-Menu-Mb {
+        display: flex;
+        flex-direction: column;
+        gap: 8vw;
+    }
+
+    /* 3 MENU BOX - MOBILE */
+    .All-Div-3-Box-Menu-Mb {
+        display: flex;
+        align-items: stretch;
+        gap: 2vw;
+        flex-wrap: nowrap;
+    }
+
+    .Menu-Box-Mb {
+        background-color: var(--bg-card);
+        display: flex;
+        color: var(--text-primary);
+        flex: 1;
+        min-width: 0;
+        align-items: center;
+        padding: 3vw 2.5vw;
+        border-radius: 3vw;
+        justify-content: space-between;
+        border: solid 1px var(--border-color);
+        gap: 1vw;
+    }
+
+    .Div-Text-Box-Mb {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        padding: initial;
+        gap: 1.5vw;
+        min-width: 0;
+    }
+
+    .Header-box-Menu-Mb {
+        color: var(--text-tertiary);
+        font-size: 2.8vw;
+    }
+
+    .The-number-Box-Mb {
+        font-size: 7vw;
+        font-weight: bold;
+        color: var(--text-primary);
+    }
+
+    .The-Item-Menu-Text-Mb {
+        color: var(--text-tertiary);
+        font-size: 2.5vw;
+    }
+
+    .The-Desc-Box-Mb {
+        color: var(--accent-primary);
+        letter-spacing: 0.5px;
+        font-size: 2.2vw;
+    }
+
+    .The-Food-Drink-Desc-Mb {
+        color: var(--accent-primary);
+        background-color: var(--accent-bg);
+        border: solid 1px var(--accent-primary);
+        padding: 0.8vw 1.5vw;
+        border-radius: 1.5vw;
+        font-size: 2.2vw;
+    }
+
+    .The-Icon-Box-Mb {
+        color: var(--accent-primary);
+        background-color: var(--accent-bg);
+        border: solid 1px var(--accent-primary);
+        border-radius: 50vw;
+        padding: 1.5vw;
+        box-shadow: 0 0 5px var(--shadow-accent);
+        flex-shrink: 0;
+    }
+
+
+
+    .The-Title-Menu-Mb {
+        font-weight: bold;
+        font-size: 8vw;
+        color: var(--text-primary);
+    }
+
+    .The-Desc-Menu-Mb {
+        color: var(--text-secondary);
+        font-size: 3vw;
+    }
+
+
+    .Div-Filter-Content-menu-Mb {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 5vw;
+    }
+
+
+
+    .The-Filter-Button-Mb {
+        background-color: var(--input-bg) !important;
+        color: var(--text-tertiary) !important;
+        height: 9vw;
+        font-size: 4vw;
+        width: 30vw;
+        border: solid 1px var(--border-color) !important;
+    }
+
+
+
+
+    .The-Filter-Button-Mb.active {
+        background-color: var(--accent-primary) !important;
+        color: black !important;
+        height: 9vw;
+        font-size: 4vw;
+        border: solid 1px var(--accent-primary) !important;
+        box-shadow: 0 0 10px var(--shadow-accent) !important;
+    }
+
+    /* Search Input Mobile */
+    .The-Input-Search-Mb {
+        width: 100%;
+        background-color: var(--input-bg) !important;
+        color: var(--text-primary) !important;
+        border: 1px solid var(--input-border) !important;
+        border-radius: 3vw !important;
+        height: 12vw !important;
+        font-size: 4vw !important;
+        padding: 0 4vw !important;
+    }
+
+    .The-Input-Search-Mb input {
+        background-color: transparent !important;
+        color: var(--text-primary) !important;
+        font-size: 4vw !important;
+    }
+
+    .The-Input-Search-Mb input::placeholder {
+        color: var(--text-muted) !important;
+        font-size: 4vw !important;
+    }
+
+    .The-Input-Search-Mb .anticon {
+        color: var(--text-muted) !important;
+        font-size: 5vw !important;
+        margin-right: 2vw !important;
+    }
+
+    .The-Input-Search-Mb:hover,
+    .The-Input-Search-Mb:focus,
+    .The-Input-Search-Mb.ant-input-focused {
+        border-color: var(--accent-primary) !important;
+        box-shadow: 0 0 8px var(--shadow-accent) !important;
+    }
+
+
+
+
+
+
+
+
+    /* The CARDS */
+
+
+    .Menu-Grid-Container-Mb {
+        display: flex;
+        flex-direction: column;
+        gap: 2vw;
+    }
+
+
+    .Menu-Card-Mb {
+        min-width: 0;
+        background: linear-gradient(145deg, var(--bg-card-gradient-start), var(--bg-card-gradient-end));
+        border: 1px solid var(--border-color);
+        border-radius: 1vw;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        height: 100%;
+        align-items: center;
+        padding: 2.5vw;
+        gap: 3vw;
+        display: flex;
+    }
+
+    .Menu-Card-Mb:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px var(--shadow-accent);
+        border-color: var(--accent-primary);
+    }
+
+    /* Menu Card Image */
+    .Menu-Card-Image-Mb {
+        height: 23vw;
+        width: 25vw;
+        border-radius: 1.4vw;
+        background: var(--input-bg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .Menu-Card-Image-Mb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .Menu-Card-No-Image-Mb {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1vw;
+        color: var(--text-muted);
+        font-size: 3.5vw;
+    }
+
+    .Menu-Card-No-Image-Mb .anticon {
+        font-size: 8vw;
+        color: var(--border-color);
+    }
+
+
+
+
+    /* Menu Card Content */
+
+    .Menu-Div-Content-Actions {
+        display: flex;
+        width: 55vw;
+        justify-content: space-between;
+    }
+
+
+
+
+    .Menu-Card-Content-Mb {
+        padding: 1.5vw;
+        display: flex;
+        flex-direction: column;
+        gap: 1vw;
+    }
+
+    .Menu-Card-Header-Mb {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3vw;
+    }
+
+    .Menu-Card-Name-Mb {
+        font-size: 5vw;
+        font-weight: bold;
+        color: var(--text-primary);
+        line-height: 1.3;
+    }
+
+    .Menu-Card-Category-Mb {
+        padding: .3vw .8vw;
+        font-size: 2.3vw;
+        border-radius: 0.5vw;
+        font-weight: bold;
+        text-transform: uppercase;
+        white-space: nowrap;
+    }
+
+    .Menu-Card-Category-Mb.food {
+        background: var(--accent-bg);
+        color: var(--accent-primary);
+        border: 1px solid var(--accent-primary);
+    }
+
+    .Menu-Card-Category-Mb.drink {
+        background: rgba(59, 130, 246, 0.12);
+        color: #3B82F6;
+        border: 1px solid #3B82F6;
+    }
+
+    .Menu-Card-Price-Mb {
+        font-size: 4vw;
+        font-weight: bold;
+        color: var(--accent-primary);
+    }
+
+    /* Menu Card Actions */
+    .Menu-Card-Actions-Mb {
+        display: flex;
+        gap: 3.5vw;
+        align-items: center;
+    }
+
+    .Menu-Edit-Btn-Mb {
+        color: var(--text-muted);
+        font-size: 5vw;
+    }
+
+
+    .Menu-Delete-Btn-Mb {
+        color: #dc2626;
+        font-size: 5vw;
+    }
+
+
+
+    /* ADD MENU */
+
+
+    .The-Plus-Button-Add-Menu-Mb {
+        background-color: var(--accent-primary) !important;
+        padding: 1vw !important;
+        width: 39vw;
+        border-radius: 23vw;
+        position: fixed;
+        bottom: 5vw;
+        right: 11px;
+        z-index: 100;
+        border: none !important;
+        box-shadow: 0 0 3px var(--shadow-accent) !important;
+    }
+
+    /* ========================= */
+    /* MODAL RESPONSIVE - MOBILE */
+    /* ========================= */
+
+    .The-Modal-Form-Menu {
+        width: 92vw !important;
+        max-width: 92vw !important;
+    }
+
+
+    .The-Desc-form {
+        font-size: 3.4vw;
+        color: var(--text-muted);
+        margin-top: 0.5vw;
+    }
+
+    .The-Title-Menus {
+        color: var(--text-primary);
+        font-size: 3.4vw;
+    }
+
+    .The-Modal-Form-Menu .ant-modal-content {
+        background-color: var(--bg-card) !important;
+        color: var(--text-primary) !important;
+        padding: 6vw 5vw !important;
+        border-radius: 4vw !important;
+    }
+
+    .The-Modal-Form-Menu .ant-modal-body {
+        padding: 0 !important;
+    }
+
+    .Div-Top-Modal-Menu {
+        display: flex;
+        align-items: center;
+        gap: 3vw;
+        color: var(--text-primary);
+    }
+
+    .Div-Top-Modal-Menu .anticon {
+        font-size: 6vw !important;
+        color: var(--accent-primary) !important;
+    }
+
+    .Div-Top-Modal-Menu>div {
+        font-size: 5.5vw !important;
+        font-weight: bold;
+        color: var(--text-primary);
+    }
+
+    .The-Modal-Form-Menu .ant-divider {
+        margin: 5vw 0 !important;
+        background: var(--border-color) !important;
+    }
+
+    /* Image Upload */
+    .Image-Upload-Container {
+        width: 100%;
+    }
+
+    .Upload-Box {
+        background-color: var(--input-bg);
+        border: 2px dashed var(--border-color);
+        border-radius: 3vw;
+        padding: 9vw 4vw;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .Upload-Box .anticon {
+        font-size: 12vw !important;
+        color: var(--accent-primary);
+    }
+
+    .Upload-Box>div:nth-child(2) {
+        font-size: 4vw !important;
+        font-weight: bold;
+        margin-top: 4vw !important;
+        color: var(--text-muted) !important;
+    }
+
+    .Upload-Box>div:nth-child(3) {
+        font-size: 3.2vw !important;
+        color: var(--text-muted) !important;
+        margin-top: 1.5vw !important;
+    }
+
+    .Image-Preview-Container {
+        position: relative;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 4vw;
+    }
+
+    .Image-Preview {
+        width: 100%;
+        height: 55vw;
+        object-fit: cover;
+        border-radius: 3vw;
+        border: 2px solid var(--border-color);
+    }
+
+    .Remove-Image-Btn {
+        background-color: #7f1d1d !important;
+        color: white !important;
+        border: 1px solid #991b1b !important;
+        font-size: 4vw !important;
+        padding: 4vw 0 !important;
+        height: auto !important;
+        font-weight: bold;
+        border-radius: 2.5vw !important;
+    }
+
+    /* Form Labels */
+    .The-Modal-Form-Menu .ant-form-item-label>label {
+        color: var(--text-primary) !important;
+        font-size: 4.2vw !important;
+    }
+
+    .The-Modal-Form-Menu .ant-form-item {
+        margin-bottom: 6vw !important;
+    }
+
+    /* Inputs */
+    .The-Modal-Form-Menu .ant-input {
+        background-color: var(--input-bg) !important;
+        color: var(--text-primary) !important;
+        border: 1px solid var(--input-border) !important;
+        font-size: 4vw !important;
+        padding: 4vw !important;
+        border-radius: 2.5vw !important;
+    }
+
+    .The-Modal-Form-Menu .ant-input::placeholder {
+        color: var(--text-muted) !important;
+    }
+
+    .The-Modal-Form-Menu .ant-input-prefix {
+        margin-right: 2vw !important;
+    }
+
+    .The-Modal-Form-Menu .ant-input-prefix span {
+        color: var(--accent-primary) !important;
+        font-weight: bold;
+        font-size: 4vw !important;
+    }
+
+    /* Category Buttons */
+    .Category-Buttons-Menu {
+        display: flex;
+        gap: 3vw;
+    }
+
+    .Category-Btn-Menu {
+        flex: 1;
+        background-color: var(--input-bg) !important;
+        color: var(--text-tertiary) !important;
+        border: 1px solid var(--border-color) !important;
+        font-size: 4vw !important;
+        padding: 4vw 0 !important;
+        height: auto !important;
+        font-weight: bold;
+        border-radius: 2.5vw !important;
+    }
+
+    .Category-Btn-Menu.active {
+        background-color: var(--accent-primary) !important;
+        color: black !important;
+        border-color: var(--accent-primary) !important;
+        box-shadow: 0 0 10px var(--shadow-accent) !important;
+    }
+
+    /* Action Buttons */
+    .Modal-Action-Buttons-Menu {
+        display: flex;
+        gap: 3vw;
+        margin-top: 9vw;
+    }
+
+    .Modal-Cancel-Btn-Menu {
+        flex: 1;
+        background-color: var(--bg-tertiary) !important;
+        color: var(--text-primary) !important;
+        border: 1px solid var(--border-color) !important;
+        font-size: 4.2vw !important;
+        padding: 4.5vw 0 !important;
+        height: auto !important;
+        font-weight: bold;
+        border-radius: 2.5vw !important;
+    }
+
+    .Modal-Submit-Btn-Menu {
+        flex: 1;
+        background-color: var(--accent-primary) !important;
+        color: black !important;
+        border: 1px solid var(--accent-primary) !important;
+        font-size: 4.2vw !important;
+        padding: 4.5vw 0 !important;
+        height: auto !important;
+        font-weight: bold;
+        box-shadow: 0 0 10px var(--shadow-accent) !important;
+        border-radius: 2.5vw !important;
+    }
+
+
+
+
+
+
+
+
+
+
+}

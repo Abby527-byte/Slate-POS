@@ -1,0 +1,1612 @@
+@import "tailwindcss";
+
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sora), sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+
+
+.All-Dashboard-Section {
+    display: flex;
+    position: relative;
+}
+
+
+.All-Content-Dash {
+    margin-left: 1w;
+    width: calc(100% - 18vw)
+}
+
+
+
+
+
+
+/* THE-CONTENT */
+
+
+.Section-Content-Dashboard {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    overflow-x: hidden;
+    margin-top: 5vw;
+}
+
+
+.Content-Container-Dash {
+    width: 50vw;
+    padding: 0 3vw;
+    margin-top: 3vw;
+
+}
+
+
+.All-In-Container-Dash {
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+}
+
+
+.The-Title-Text-Content {
+    font-weight: bold;
+    font-size: 3vw;
+    color: var(--text-primary);
+
+}
+
+.The-Desc-Text-Content {
+    color: var(--text-secondary);
+    font-size: 1vw;
+}
+
+
+.All-Div-Top-Dash {
+    display: flex;
+    align-items: center;
+    width: stretch;
+    justify-content: space-between;
+}
+
+
+.The-Add-Order-Food-Button {
+    background-color: var(--accent-primary);
+    color: black;
+    font-size: 1vw;
+    font-weight: bold;
+    border: solid 1px var(--accent-primary);
+    border-radius: 0;
+    box-shadow: 0 0 10px var(--shadow-accent) !important;
+}
+
+.The-Add-Order-Food-Button.ant-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px var(--shadow-accent) !important;
+    background-color: var(--accent-primary-hover) !important;
+    color: black !important;
+    border: solid 1px var(--accent-primary-hover) !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.Div-Filter-Content-Dashboard {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    height: 3.8vw;
+}
+
+.The-Filter-Button {
+    background-color: var(--input-bg);
+    color: var(--text-tertiary);
+    font-size: 1vw;
+    border: solid 1px var(--border-color);
+}
+
+.The-Filter-Button.ant-btn:hover {
+    background-color: var(--accent-primary-hover) !important;
+    color: black !important;
+    font-size: 1vw;
+    border-color: var(--accent-primary) !important;
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+
+.The-Filter-Button.active {
+    background-color: var(--accent-primary);
+    color: black;
+    font-size: 1vw;
+    border: solid 1px var(--accent-primary);
+    box-shadow: 0 0 10px var(--shadow-accent);
+}
+
+
+
+
+/* RIGHT */
+
+
+.Right-Content-Container {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+    width: 28vw;
+    /* height: min(52vw, 99.84vh); */
+    height: 91%;
+    position: fixed;
+    left: 72vw;
+    border: solid 1px var(--border-color);
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+
+.Header-Right-Content {
+    display: flex;
+    align-items: center;
+    gap: 8vw;
+    padding: 2vw;
+}
+
+
+.Title-Right-Content {
+    font-size: 1.7vw;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+
+.Desc-Right-Content {
+    font-size: 1vw;
+    color: var(--text-secondary);
+}
+
+
+.Div-Total-Item-Text {
+    background-color: var(--bg-card);
+    color: var(--text-secondary);
+    border: solid 1px var(--border-color);
+    padding: 0.5vw;
+    border-radius: 0.5vw;
+    display: flex;
+    align-items: center;
+    gap: 0.6vw;
+
+}
+
+
+
+
+
+
+
+
+.Container-Order-Dash {
+    max-height: 32vw;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vw;
+    padding-bottom: 1.5vw;
+    padding: 1vw;
+
+
+}
+
+
+.Container-Order-Dash::-webkit-scrollbar {
+    width: 6px;
+}
+
+.Container-Order-Dash::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.Container-Order-Dash::-webkit-scrollbar-thumb {
+    background: var(--accent-primary);
+    border-radius: 10px;
+}
+
+
+
+
+
+.Div-Order-Dash {
+    padding: 2vw;
+    border: 2px solid var(--border-color);
+    border-radius: 1vw;
+}
+
+/* Box order merah kelap-kelip saat overdue (Desktop + Mobile) */
+.Div-Order-Dash.order-alert,
+.Mb-TheOrder-Card.order-alert {
+    animation: order-alert-blink 1s ease-in-out infinite;
+}
+
+@keyframes order-alert-blink {
+    0%, 100% {
+        border-color: var(--border-color);
+        box-shadow: none;
+    }
+    50% {
+        border-color: #ff4d4f;
+        box-shadow: 0 0 12px rgba(255, 77, 79, 0.55), inset 0 0 0 999px rgba(255, 77, 79, 0.12);
+    }
+}
+
+
+/* Order Card Styles */
+.Order-Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5vw;
+}
+
+.Order-Customer-Name {
+    font-size: 1.3vw;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.Order-Date {
+    font-size: 0.8vw;
+    color: var(--text-secondary);
+    margin-top: 0.3vw;
+}
+
+.Order-Status-Badge {
+    background-color: var(--accent-bg);
+    color: var(--accent-primary);
+    border: 1px solid var(--accent-primary);
+    padding: 0.3vw 1vw;
+    border-radius: 0.5vw;
+    font-size: 0.8vw;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.Order-Items-List {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8vw;
+}
+
+.Order-Item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-card);
+    padding: 0.8vw;
+    border-radius: 0.5vw;
+    border: 1px solid var(--border-color);
+}
+
+.Order-Item-Info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2vw;
+}
+
+.Order-Item-Name {
+    font-size: 1vw;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.Order-Item-Category {
+    font-size: 0.8vw;
+    color: var(--text-secondary);
+}
+
+.Order-Item-Right {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.Order-Item-Qty {
+    background-color: var(--border-color);
+    color: var(--accent-primary);
+    padding: 0.3vw 0.6vw;
+    border-radius: 0.3vw;
+    font-size: 0.9vw;
+    font-weight: bold;
+}
+
+.Order-Item-Price {
+    font-size: 1vw;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.Order-Total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2vw;
+    color: var(--text-primary);
+}
+
+.Order-Total-Amount {
+    font-size: 1.8vw;
+    font-weight: bold;
+    color: var(--accent-primary);
+}
+
+.Order-Notes {
+    background-color: var(--bg-card);
+    padding: 1vw;
+    border-radius: 0.5vw;
+    border: 1px solid var(--border-color);
+}
+
+.Order-Notes-Label {
+    font-size: 0.9vw;
+    color: var(--accent-primary);
+    font-weight: bold;
+    margin-bottom: 0.5vw;
+}
+
+.Order-Notes-Text {
+    font-size: 0.9vw;
+    color: var(--text-secondary);
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.Order-Actions {
+    display: flex;
+    gap: 0.8vw;
+    margin-top: 1vw;
+}
+
+.Order-Complete-Btn {
+    flex: 1;
+    background-color: var(--accent-primary) !important;
+    color: black !important;
+    border: 1px solid var(--accent-primary) !important;
+    font-size: 1vw;
+    font-weight: bold;
+    padding: 0.8vw;
+    height: auto;
+    box-shadow: 0 0 10px var(--shadow-accent) !important;
+}
+
+.Order-Complete-Btn:hover {
+    background-color: var(--accent-primary-hover) !important;
+    transform: translateY(-2px);
+}
+
+.Order-Delete-Btn {
+    flex: 1;
+    background-color: #ff4d4f36 !important;
+    color: #ff4d4f !important;
+    border: 1px solid #ff4d4f !important;
+    font-size: 1vw;
+    font-weight: bold;
+    padding: 0.8vw;
+    height: auto;
+}
+
+.Order-Delete-Btn:hover {
+    background-color: #ff4d4f !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+.Order-Edit-Btn {
+    flex: 1;
+    background-color: #ffa50036 !important;
+    color: #FFA500 !important;
+    border: 1px solid #FFA500 !important;
+    font-size: 1vw;
+    font-weight: bold;
+    padding: 0.8vw;
+    height: auto;
+}
+
+.Order-Edit-Btn:hover {
+    background-color: #FFA500 !important;
+    color: black !important;
+    transform: translateY(-2px);
+}
+
+.Empty-Orders {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5vw 2vw;
+    color: var(--text-secondary);
+}
+
+/* Empty Menu State */
+.Empty-Menu-State {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5vw 2vw;
+    color: var(--text-secondary);
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+/* Edit Modal Styles */
+.the-Edit-Text {
+    color: #FFA500;
+    background-color: #ffa50036;
+    border: solid 1px #FFA500;
+    padding: 0.1vw 0.5vw;
+    border-radius: 0.5vw;
+    font-size: 1vw;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: center;
+}
+
+.Modal-Edit-Submit-Btn {
+    flex: 1;
+    background-color: #FFA500 !important;
+    color: black !important;
+    border: 1px solid #FFA500 !important;
+    font-size: 1vw;
+    padding: 1vw;
+    height: auto;
+    font-weight: bold;
+    box-shadow: 0 0 10px #FFA500 !important;
+}
+
+.Modal-Edit-Submit-Btn:hover {
+    background-color: #ffa500cc !important;
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px #FFA500 !important;
+}
+
+
+
+
+
+
+
+
+.Footer-Container-Dash-Order {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    padding: 1vw 2vw;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5vw;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    border-top: 1px solid var(--accent-primary);
+}
+
+
+
+.Div-Top-Text-Footer-Dash {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.Text-Summary-Footer-Dash {
+    color: var(--text-secondary);
+    letter-spacing: 1px;
+    font-size: 1vw;
+}
+
+
+
+
+
+
+/* MODAL PART */
+
+.The-Modal-Form .ant-modal-content {
+    background-color: var(--bg-card) !important;
+    color: var(--text-primary) !important;
+}
+
+/* PC Modal width constraint */
+.The-Modal-Form .ant-modal {
+    max-width: 600px !important;
+    width: 100% !important;
+}
+
+.Div-Top-Modal {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    color: var(--text-primary);
+}
+
+.the-Draft-Text {
+    color: var(--accent-primary);
+    background-color: var(--accent-bg);
+    border: solid 1px var(--accent-primary);
+    padding: 0.1vw 0.5vw;
+    border-radius: 0.5vw;
+    font-size: 1vw;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Modal Item Section */
+.Modal-Item-Section {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 1.5vw;
+    border-radius: 0.5vw;
+}
+
+.Modal-Item-Filter-Buttons {
+    display: flex;
+    gap: 1vw;
+}
+
+.Modal-Filter-Btn {
+    background-color: var(--border-color) !important;
+    color: var(--text-secondary) !important;
+    border: 1px solid var(--border-color-light) !important;
+    font-size: 0.9vw;
+    padding: 0.5vw 1.5vw;
+    height: auto;
+}
+
+.Modal-Filter-Btn:hover {
+    background-color: var(--accent-primary-hover) !important;
+    color: black !important;
+    border-color: var(--accent-primary) !important;
+}
+
+.Modal-Filter-Btn.active {
+    background-color: var(--accent-primary) !important;
+    color: black !important;
+    border-color: var(--accent-primary) !important;
+    font-weight: bold;
+    box-shadow: 0 0 10px var(--shadow-accent);
+}
+
+
+.Modal-Input-Style::placeholder {
+    color: var(--text-muted);
+}
+
+.Modal-Input-Styless input::placeholder {
+    color: var(--text-muted);
+}
+
+
+
+/* TheItem */
+
+.Div-Modal-Items {
+    max-height: 15vw;
+    overflow-y: auto;
+    margin-top: 2vw;
+    color: var(--text-primary);
+}
+
+.Div-Modal-Items::-webkit-scrollbar {
+    width: 6px;
+}
+
+.Div-Modal-Items::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.Div-Modal-Items::-webkit-scrollbar-thumb {
+    background: var(--accent-primary);
+    border-radius: 10px;
+}
+
+
+.The-Box-Items {
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    background-color: var(--border-color);
+    color: var(--text-primary);
+    padding: 1.3vw;
+    border: solid 1px var(--border-color-light);
+    border-radius: 1vw;
+    margin-bottom: 1vw;
+    transition: all 0.3s ease;
+}
+
+.The-Box-Items:hover {
+    border-color: var(--accent-primary);
+    transform: translateX(5px);
+}
+
+
+
+
+
+
+
+
+
+/* Modal Footer Summary */
+.Modal-Footer-Summary {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 1.5vw;
+    border-radius: 0.5vw;
+    margin-top: 1vw;
+}
+
+.Modal-Summary-Row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Modal Action Buttons */
+.Modal-Action-Buttons {
+    display: flex;
+    gap: 1vw;
+    margin-top: 1.5vw;
+}
+
+.Modal-Cancel-Btn {
+    flex: 1;
+    background-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color-light) !important;
+    font-size: 1vw;
+    padding: 1vw;
+    height: auto;
+    font-weight: bold;
+}
+
+.Modal-Cancel-Btn:hover {
+    background-color: var(--bg-hover) !important;
+    transform: translateY(-2px);
+}
+
+.Modal-Submit-Btn {
+    flex: 1;
+    background-color: var(--accent-primary) !important;
+    color: black !important;
+    border: 1px solid var(--accent-primary) !important;
+    font-size: 1vw;
+    padding: 1vw;
+    height: auto;
+    font-weight: bold;
+    box-shadow: 0 0 10px var(--shadow-accent) !important;
+}
+
+.Modal-Submit-Btn:hover {
+    background-color: var(--accent-primary-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px var(--shadow-accent) !important;
+}
+
+
+
+
+
+
+
+
+
+/* ITEM MENU */
+
+
+/* Menu Grid Container */
+.Menu-Grid-Container-Dash {
+    display: grid;
+    width: 114%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1vw;
+}
+
+/* Menu Card */
+
+.Menu-Card-Dash {
+    min-width: 0;
+    background: linear-gradient(145deg, var(--bg-card-gradient-start), var(--bg-card-gradient-end));
+    border: 1px solid var(--border-color);
+    border-radius: 1vw;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.Menu-Card-Dash:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px var(--shadow-accent);
+    border-color: var(--accent-primary);
+}
+
+/* Menu Card Image */
+.Menu-Card-Image-Dash {
+    width: 100%;
+    height: 12vw;
+    background: var(--input-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.Menu-Card-Image-Dash img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.Menu-Card-No-Image-Dash {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5vw;
+    color: var(--text-muted);
+    font-size: 1vw;
+}
+
+.Menu-Card-No-Image-Dash .anticon {
+    font-size: 3vw;
+    color: var(--border-color);
+}
+
+/* Menu Card Content */
+.Menu-Card-Content-Dash {
+    padding: 1.5vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+    flex: 1;
+}
+
+.Menu-Card-Header-Dash {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5vw;
+}
+
+.Menu-Card-Name-Dash {
+    font-size: 1.2vw;
+    font-weight: bold;
+    color: var(--text-primary);
+    flex: 1;
+    line-height: 1.3;
+}
+
+.Menu-Card-Category-Dash {
+    font-size: 0.7vw;
+    padding: 0.3vw 0.8vw;
+    border-radius: 0.5vw;
+    font-weight: bold;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.Menu-Card-Category-Dash.food {
+    background: var(--accent-bg);
+    color: var(--accent-primary);
+    border: 1px solid var(--accent-primary);
+}
+
+.Menu-Card-Category-Dash.drink {
+    background: rgba(59, 130, 246, 0.12);
+    color: #3B82F6;
+    border: 1px solid #3B82F6;
+}
+
+.Menu-Card-Price-Dash {
+    font-size: 1.5vw;
+    font-weight: bold;
+    color: var(--accent-primary);
+    margin-top: auto;
+}
+
+
+
+
+
+
+
+.Dashboard-Section-Mb {
+    display: none;
+}
+
+
+/* MOBILE VERSION */
+
+
+@media (max-width: 768px) {
+
+
+
+    .The-All-Dashboard-Section-Pc {
+        display: none !important;
+    }
+
+
+
+
+
+    .Dashboard-Section-Mb {
+        display: block;
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+
+    .Dashboard-Container-Mb {
+        width: 100vw;
+        padding: 5vw;
+        margin-top: 10vw;
+    }
+
+
+
+
+
+    .The-Top-Div-Dashboard-Mb {
+        display: flex;
+        flex-direction: column;
+        gap: 1vw;
+
+    }
+
+
+    .The-Title-Top-Dashboard-Mb {
+        color: var(--text-primary);
+        font-size: 7vw;
+        font-weight: bold;
+    }
+
+
+    .The-Desc-Top-Dashboard-Mb {
+        color: var(--text-secondary);
+        font-size: 4vw;
+    }
+
+
+
+
+    /* Search Input Mobile */
+    .The-Input-Search-Dahsboard-Mb {
+        width: 100%;
+        background-color: var(--input-bg) !important;
+        color: var(--text-primary) !important;
+        border: 1px solid var(--input-border) !important;
+        border-radius: 3vw !important;
+        height: 12vw !important;
+        font-size: 4vw !important;
+        padding: 0 4vw !important;
+        margin-top: 10vw;
+    }
+
+    .The-Input-Search-Dahsboard-Mb input {
+        background-color: transparent !important;
+        color: var(--text-primary) !important;
+        font-size: 4vw !important;
+    }
+
+    .The-Input-Search-Dahsboard-Mb input::placeholder {
+        color: var(--text-muted) !important;
+        font-size: 4vw !important;
+    }
+
+    .The-Input-Search-Dahsboard-Mb .anticon {
+        color: var(--text-muted) !important;
+        font-size: 5vw !important;
+        margin-right: 2vw !important;
+    }
+
+    .The-Input-Search-Dahsboard-Mb:hover,
+    .The-Input-Search-Dahsboard-Mb:focus,
+    .The-Input-Search-Dahsboard-Mb.ant-input-focused {
+        border-color: var(--accent-primary) !important;
+        box-shadow: 0 0 8px var(--shadow-accent) !important;
+    }
+
+
+
+
+    .The-Div-Filter-Button-Dashboard-Mb {
+        display: flex;
+        align-items: center;
+        gap: 5vw;
+        margin-top: 8vw;
+        justify-content: center;
+    }
+
+
+
+    .The-Filter-Button-Mb {
+        background-color: var(--input-bg);
+        color: var(--text-tertiary);
+        font-size: 5vw;
+        height: 10vw;
+        width: 26.3vw;
+        border: solid 1px var(--border-color);
+    }
+
+    .The-Filter-Button-Mb.ant-btn:hover {
+        background-color: var(--accent-primary-hover) !important;
+        color: black !important;
+        font-size: 5vw;
+        border-color: var(--accent-primary) !important;
+        transform: translateY(-5px);
+        transition: all 0.3s ease;
+    }
+
+
+    .The-Filter-Button-Mb.active {
+        background-color: var(--accent-primary);
+        color: black;
+        font-size: 5vw;
+        border: solid 1px var(--accent-primary);
+        box-shadow: 0 0 10px var(--shadow-accent);
+    }
+
+
+
+
+
+    /* THE-MENU-GRID */
+
+
+    .Menu-Grid-Container-Dash-Mb {
+        display: flex;
+        flex-direction: column;
+        margin-top: 10vw;
+        gap: 5vw;
+    }
+
+
+    .Menu-Card-Dash-Mb {
+        background: linear-gradient(145deg, var(--bg-card-gradient-start), var(--bg-card-gradient-end));
+        border: 1px solid var(--border-color);
+        cursor: pointer;
+        border-radius: 1vw;
+        align-items: center;
+        gap: 5vw;
+        min-width: 0;
+        height: 100%;
+        padding: 2.5vw;
+        transition: all .3s;
+        display: flex;
+        overflow: hidden;
+        transition: all 0.3s ease;
+
+    }
+
+
+
+    .Menu-Card-Dash-Mb:hover {
+        transform: translateY(-10px);
+        border: solid 1px var(--accent-primary-hover);
+
+    }
+
+
+    .Menu-Card-Image-Dash-Mb {
+        background: var(--input-bg);
+        border-radius: 1.4vw;
+        justify-content: center;
+        align-items: center;
+        width: 25vw;
+        height: 23vw;
+        display: flex;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .Menu-Card-Image-Dash-Mb img {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+    }
+
+
+    .Menu-Card-No-Image-Dash-Mb {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1vw;
+        color: var(--text-muted);
+        font-size: 3.5vw;
+    }
+
+    .Menu-Card-No-Image-Dash-Mb .anticon {
+        font-size: 8vw;
+        color: var(--border-color);
+    }
+
+
+
+    .Menu-Card-Header-Dash-Mb {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3vw;
+        display: flex;
+
+    }
+
+
+
+    .Menu-Card-Category-Dash-Mb {
+        text-transform: uppercase;
+        white-space: nowrap;
+        border-radius: .5vw;
+        padding: .3vw .8vw;
+        font-size: 2.3vw;
+        font-weight: bold;
+    }
+
+    .Menu-Card-Category-Dash-Mb.drink {
+        color: #3b82f6;
+        background: #3b82f61f;
+        border: 1px solid #3b82f6;
+    }
+
+
+    .Menu-Card-Category-Dash-Mb.food {
+        background: var(--accent-bg);
+        color: var(--accent-primary);
+        border: 1px solid var(--accent-primary);
+    }
+
+
+
+
+    .Menu-Card-Name-Dash-Mb {
+        color: var(--text-primary);
+        font-size: 5vw;
+        font-weight: bold;
+        line-height: 1.3;
+    }
+
+
+
+    .Menu-Card-Price-Dash-Mb {
+        color: var(--accent-primary);
+        font-size: 4vw;
+        font-weight: bold;
+    }
+
+
+
+
+    .Div-Two-The-Order-Button-Mb {
+        display: flex;
+        flex-direction: column;
+        right: 5vw;
+        position: fixed;
+        bottom: 8vw;
+        gap: 12px;
+        z-index: 1000;
+    }
+
+    .Mb-The-Order-Btn,
+    .Mb-Add-Order-Btn {
+        background-color: var(--accent-primary) !important;
+        color: black !important;
+        font-weight: bold !important;
+        border: solid 1px var(--accent-primary) !important;
+        border-radius: 0 !important;
+        box-shadow: 0 0 12px var(--shadow-accent) !important;
+        text-transform: none !important;
+        width: 40vw !important;
+        height: 52px !important;
+        font-size: 4vw !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        border-radius: 5vw !important;
+    }
+
+
+    .Mb-Add-Order-Btn.ant-btn:hover {
+        background-color: var(--accent-primary-hover) !important;
+        color: black !important;
+        transform: translateY(-2px);
+        box-shadow: 0 0 18px var(--shadow-accent) !important;
+    }
+
+   
+
+    /* Mobile The-Order Modal (match PC design + fixed omset) */
+    .Mb-The-Order-Modal .ant-modal-content {
+        border-radius: 12px !important;
+        background-color: var(--bg-card) !important;
+        color: var(--text-primary) !important;
+        box-shadow: 0 8px 32px var(--shadow-accent) !important;
+        padding: 0 !important;
+        max-height: 85vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .Mb-TheOrder-Header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 16px 24px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .Mb-TheOrder-List {
+        padding: 0 24px 24px 24px;
+        overflow-y: auto;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .Mb-TheOrder-Card {
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .Mb-TheOrder-Header {
+        display: flex;
+        justify-content: space-between;
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .Mb-TheOrder-Customer {
+        font-weight: bold;
+        font-size: 17px;
+        color: var(--text-primary);
+    }
+
+    .Mb-TheOrder-Date {
+        font-size: 14px;
+        color: var(--text-secondary);
+    }
+
+    .Mb-TheOrder-Items {
+        padding: 0 20px;
+    }
+
+    .Mb-TheOrder-Item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .Mb-TheOrder-Item:last-child {
+        border-bottom: none;
+    }
+
+    .Mb-TheOrder-Item-Name {
+        font-weight: 600;
+        color: var(--text-primary);
+        font-size: 15px;
+    }
+
+    .Mb-TheOrder-Item-Category {
+        font-size: 13px;
+        color: var(--text-secondary);
+    }
+
+    .Mb-TheOrder-Item-Right {
+        display: flex;
+        gap: 12px;
+    }
+
+    .Mb-TheOrder-Item-Qty {
+        font-weight: bold;
+        color: var(--accent-primary);
+        min-width: 30px;
+    }
+
+    .Mb-TheOrder-Item-Price {
+        font-weight: bold;
+        color: var(--text-primary);
+        min-width: 70px;
+        text-align: right;
+    }
+
+    .Mb-TheOrder-Total {
+        display: flex;
+        justify-content: space-between;
+        padding: 16px 20px;
+        border-top: 1px solid var(--border-color);
+        background-color: var(--bg-card);
+    }
+
+    .Mb-TheOrder-Total-Amount {
+        font-weight: bold;
+        font-size: 18px;
+        color: var(--accent-primary);
+    }
+
+    .Mb-TheOrder-Notes {
+        padding: 12px 20px;
+        background-color: var(--accent-bg);
+        border-radius: 8px;
+        margin: 0 20px 16px 20px;
+    }
+
+    .Mb-TheOrder-Notes-Label {
+        font-size: 13px;
+        color: var(--text-secondary);
+        font-weight: 600;
+        margin-bottom: 4px;
+    }
+
+    .Mb-TheOrder-Notes-Text {
+        font-size: 14px;
+        color: var(--text-primary);
+    }
+
+    .Mb-TheOrder-Actions {
+        display: flex;
+        gap: 12px;
+        padding: 20px 24px;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .Mb-TheOrder-Done-Btn {
+        flex: 1;
+        background-color: var(--accent-primary) !important;
+        color: black !important;
+        border: none !important;
+        border-radius: 12px !important;
+        height: 52px !important;
+        font-weight: bold !important;
+        font-size: 16px !important;
+        box-shadow: 0 0 12px var(--shadow-accent) !important;
+    }
+
+    .Mb-TheOrder-Edit-Btn {
+        flex: 1;
+        border: 1px solid var(--border-color-light) !important;
+        color: var(--text-primary) !important;
+        background-color: var(--border-color) !important;
+        border-radius: 12px !important;
+        height: 52px !important;
+        font-weight: bold !important;
+        font-size: 16px !important;
+    }
+
+    .Mb-TheOrder-Done-Btn:hover {
+        background-color: var(--accent-primary-hover) !important;
+    }
+
+    .Mb-TheOrder-Edit-Btn:hover {
+        background-color: var(--bg-hover) !important;
+        border-color: var(--accent-primary) !important;
+    }
+
+    .Mb-TheOrder-Empty {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 24px;
+        text-align: center;
+    }
+
+    /* Fixed Total Omset Bar at bottom of The-Order modal */
+    .Mb-Omset-Fixed-Bar {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 24px;
+        background: linear-gradient(180deg, transparent 0%, var(--bg-card) 100%);
+        border-top: 1px solid var(--border-color);
+        z-index: 10;
+        backdrop-filter: blur(4px);
+    }
+
+    .Mb-Omset-Label {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--text-secondary);
+    }
+
+    .Mb-Omset-Value {
+        font-size: 20px;
+        font-weight: bold;
+        color: var(--accent-primary);
+    }
+
+    /* Ensure modal is scrollable on mobile */
+    .The-Modal-Form.Mb-Add-Order-Modal .ant-modal-body,
+    .The-Modal-Form.Mb-The-Order-Modal .ant-modal-body {
+        padding: 0 !important;
+        overflow-y: auto;
+    }
+
+    .The-Modal-Form.Mb-Add-Order-Modal .ant-modal,
+    .The-Modal-Form.Mb-The-Order-Modal .ant-modal,
+    .The-Modal-Form.Mb-Edit-Order-Modal .ant-modal {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+
+
+
+    /* EDIT MODAL & ADD MODAL */
+
+    /* Modal shell (Add & Edit) - exclude The-Order modal */
+    .The-Modal-Form:not(.Mb-The-Order-Modal) {
+        top: 4vh !important;
+        width: 92vw !important;
+        max-width: 92vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-modal-container,
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-modal-content {
+        background-color: var(--bg-card) !important;
+        color: var(--text-primary) !important;
+        padding: 5vw 4.5vw !important;
+        border-radius: 4vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-modal-close {
+        top: 2.5vw !important;
+        inset-inline-end: 2.5vw !important;
+        width: 9vw !important;
+        height: 9vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-modal-close-icon {
+        font-size: 4.5vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-modal-body {
+        padding: 0 !important;
+        max-height: 78vh;
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    
+    /* Modal header */
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Div-Top-Modal {
+        gap: 3vw;
+        padding-right: 8vw;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Div-Top-Modal .anticon {
+        font-size: 6vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Div-Top-Modal > div:nth-child(2) {
+        font-size: 5vw !important;
+        line-height: 1.2;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .the-Draft-Text,
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .the-Edit-Text {
+        flex-shrink: 0;
+        margin-left: auto;
+        font-size: 3.2vw !important;
+        padding: 1vw 2.5vw !important;
+        border-radius: 2vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-divider {
+        margin: 4vw 0 !important;
+    }
+
+    /* Form labels */
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-form-item {
+        margin-bottom: 5vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-form-item-label {
+        padding-bottom: 2vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-form-item-label > label {
+        height: auto !important;
+        font-size: 4vw !important;
+        line-height: 1.3;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .ant-form-item-label > label > span {
+        font-size: 4vw !important;
+        color: var(--text-primary) !important;
+    }
+
+    /* Inputs & textarea */
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Input-Style {
+        background-color: var(--input-bg) !important;
+        color: var(--text-primary) !important;
+        border: 1px solid var(--input-border) !important;
+        border-radius: 2.5vw !important;
+        font-size: 4vw !important;
+        padding: 3.5vw 4vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) textarea.Modal-Input-Style {
+        min-height: 24vw;
+        line-height: 1.5;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Input-Style::placeholder {
+        color: var(--text-muted) !important;
+        font-size: 3.8vw !important;
+    }
+
+    /* Item picker section */
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Item-Section {
+        padding: 4vw !important;
+        border-radius: 3vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Item-Filter-Buttons {
+        gap: 3vw;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Filter-Btn {
+        flex: 1;
+        height: auto !important;
+        font-size: 4vw !important;
+        padding: 3vw 0 !important;
+        border-radius: 2.5vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Input-Styless {
+        margin-top: 4vw !important;
+        padding: 3vw 4vw !important;
+        border-radius: 2.5vw !important;
+        font-size: 4vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Input-Styless input {
+        font-size: 4vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Input-Styless input::placeholder {
+        font-size: 3.8vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Input-Styless .ant-input-prefix {
+        margin-right: 2.5vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Input-Styless .ant-input-prefix .anticon {
+        font-size: 4.5vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Div-Modal-Items {
+        max-height: 40vh !important;
+        margin-top: 4vw !important;
+        padding-right: 1vw;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Div-Modal-Items > div:not(.The-Box-Items) {
+        font-size: 4vw !important;
+        padding: 6vw 2vw !important;
+    }
+
+    /* Item card */
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items {
+        gap: 3vw;
+        padding: 4vw !important;
+        border-radius: 3vw !important;
+        margin-bottom: 3vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items:hover {
+        transform: none;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items > div:first-child > div:first-child {
+        font-size: 4.2vw !important;
+        line-height: 1.3;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items > div:first-child > div:last-child {
+        margin-top: 1vw;
+        font-size: 3.2vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items > div:last-child {
+        flex-shrink: 0;
+        gap: 2.5vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items > div:last-child > div:first-child {
+        font-size: 4.2vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items > div:last-child > div:last-child {
+        gap: 2vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items .ant-btn {
+        height: auto !important;
+        min-width: 9vw !important;
+        padding: 2vw 3vw !important;
+        font-size: 4vw !important;
+        border-radius: 2vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items .ant-btn .anticon {
+        font-size: 3.6vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .The-Box-Items > div:last-child > div:last-child > span {
+        min-width: 7vw !important;
+        font-size: 4vw !important;
+    }
+
+    /* Subtotal summary */
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Footer-Summary {
+        margin-top: 4vw !important;
+        padding: 4vw !important;
+        border-radius: 3vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Footer-Summary .Modal-Summary-Row > span:first-child {
+        font-size: 3.6vw !important;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Footer-Summary .Modal-Summary-Row > span:last-child {
+        font-size: 5vw !important;
+    }
+
+    /* Action buttons */
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Action-Buttons {
+        gap: 3vw;
+        margin-top: 5vw;
+    }
+
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Cancel-Btn,
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Submit-Btn,
+    .The-Modal-Form:not(.Mb-The-Order-Modal) .Modal-Edit-Submit-Btn {
+        height: auto !important;
+        font-size: 4.2vw !important;
+        padding: 4.5vw 0 !important;
+        border-radius: 2.5vw !important;
+    }
+}

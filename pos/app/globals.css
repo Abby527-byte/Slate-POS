@@ -1,0 +1,382 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #0E0E0E;
+  --bg-secondary: #151515;
+  --bg-tertiary: #080808;
+  --bg-card: #1a1a1a;
+  --bg-card-gradient-start: #1a1a1a;
+  --bg-card-gradient-end: #0f0f0f;
+  --bg-sider: #000000;
+  --bg-header: #151515;
+  --text-primary: #ffffff;
+  --text-secondary: #94a395;
+  --text-tertiary: #9CA3AF;
+  --text-muted: #6B7280;
+  --border-color: #262626;
+  --border-color-light: rgba(211, 211, 211, 0.153);
+  --accent-primary: #3FE56C;
+  --accent-primary-hover: #35c75a;
+  --accent-bg: rgba(63, 229, 108, 0.125);
+  --shadow-accent: rgba(63, 229, 108, 0.3);
+  --input-bg: #1D1D1D;
+  --input-border: #262626;
+  --bg-hover: #3a3a3a;
+  --text-simple: #3FE56C;
+}
+
+[data-theme="light"] {
+  --bg-primary: #f8f9fa;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-card-gradient-start: #ffffff;
+  --bg-card-gradient-end: #f9fafb;
+  --bg-sider: #ffffff;
+  --bg-header: #ffffff;
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --text-tertiary: #374151;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+  --border-color-light: rgba(0, 0, 0, 0.08);
+  --accent-primary: #22c55e;
+  --accent-primary-hover: #16a34a;
+  --accent-bg: rgba(34, 197, 94, 0.12);
+  --shadow-accent: rgba(34, 197, 94, 0.25);
+  --input-bg: #ffffff;
+  --input-border: #d1d5db;
+  --bg-hover: #f3f4f6;
+  --text-simple: #1f2937;
+}
+
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sora), sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Register Page */
+
+
+
+
+.Header-registe-Section {
+  width: 100%;
+  overflow-x: hidden;
+  background-color: var(--bg-header);
+  color: var(--text-primary);
+  height: 5vw;
+  align-items: center;
+  display: flex;
+  padding: 0 3vw;
+  position: relative;
+  z-index: 100;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+
+.left-text-Div-header-register {
+  display: flex;
+  align-items: center;
+  gap: 1.3vw;
+}
+
+
+.The-Border-Cirlce {
+  border: solid var(--accent-primary) 1px;
+  border-radius: 1vw;
+  padding: 1vw;
+  opacity: 0.8;
+}
+
+.Header-Circle {
+  width: 0.8vw;
+  height: 0.8vw;
+  border-radius: 5vw;
+  background-color: var(--accent-primary);
+  box-shadow: 0 0 1vw var(--shadow-accent);
+
+}
+
+.Pos-green-text {
+  color: var(--accent-primary);
+}
+
+.The-header-text-register {
+  font-weight: bold;
+  font-size: 1.5vw;
+  color: var(--text-primary);
+
+}
+
+
+
+
+.Right-text-Div-header-register {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
+
+
+.header-Sistem-Online-Reg {
+  color: var(--text-secondary);
+  font-size: 1.1vw;
+  letter-spacing: 3px;
+
+}
+
+.The-Border-Cirlce2 {
+  width: 0.6vw;
+  height: 0.6vw;
+  border-radius: 5vw;
+  background-color: var(--accent-primary);
+  box-shadow: 0 0 1vw var(--shadow-accent);
+}
+
+
+
+.Section-Register {
+  width: 100%;
+  display: flex;
+  justify-items: center;
+}
+
+.Register-Container {
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: min(51vw, 90.667vh)
+}
+
+
+.The-gradient-background {
+  background: linear-gradient(1deg, var(--accent-primary) 0%, transparent 70%);
+  filter: blur(10vw);
+  position: absolute;
+  z-index: 1;
+  top: -21vw;
+  width: 45vw;
+  height: 41vw;
+  opacity: 0.2;
+}
+
+
+.The-register-Form {
+  background-color: var(--bg-card);
+  border-radius: 1vw;
+  border: solid 1px var(--border-color-light);
+  position: relative;
+  z-index: 50;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.All-Div-reg-Form {
+  padding: 2vw;
+  display: flex;
+  flex-direction: column;
+  gap: 2vw;
+}
+
+
+.The-top-Form-Reg {
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1vw;
+}
+
+.Icon-Form {
+  font-size: 1.5vw;
+  color: var(--accent-primary);
+  background-color: var(--bg-tertiary);
+  padding: 0.7vw;
+  border-radius: 1vw;
+}
+
+
+.Div-text-Form-reg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.Slate-text-top-Form {
+  font-weight: bold;
+  font-size: 2vw;
+  color: var(--text-primary);
+}
+
+
+.The-Text-Reg {
+  letter-spacing: 3px;
+  color: var(--text-secondary);
+
+}
+
+
+
+
+.The-input-Div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5vw;
+}
+
+.the-label-input {
+  color: var(--text-secondary);
+  letter-spacing: 2px;
+
+}
+
+.The-Input {
+  width: min(35.556vh, 20vw);
+}
+
+
+.The-Button-Register {
+  background-color: var(--accent-primary);
+  color: black;
+  border: none;
+  width: min(35.556vh, 20vw);
+}
+
+.The-Button-Register:hover {
+  background-color: var(--accent-primary-hover) !important;
+  border-color: var(--accent-primary-hover) !important;
+  color: #fff !important;
+  box-shadow: 0 0 1vw var(--shadow-accent);
+  transform: translateY(-0.5vw);
+}
+
+
+.The-Login-link {
+  color: var(--text-secondary);
+  letter-spacing: 1.5px;
+  font-size: 1vw;
+  margin-top: -1vw;
+}
+
+.The-Login-link:hover {
+  color: var(--accent-primary);
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+  .Header-registe-Section {
+    height: auto;
+    padding: 4vw 5vw;
+  }
+
+  .left-text-Div-header-register {
+    align-items: center;
+    gap: 2vw;
+    display: flex;
+  }
+
+  .The-header-text-register {
+    font-size: 5vw;
+  }
+
+  .Right-text-Div-header-register {
+    align-items: center;
+    gap: 2vw;
+    display: flex;
+  }
+
+  .The-Border-Cirlce2 {
+    background-color: var(--accent-primary);
+    border-radius: 5vw;
+    width: 1.2vw;
+    height: 1.2vw;
+    box-shadow: 0 0 1vw var(--shadow-accent);
+  }
+
+  .header-Sistem-Online-Reg {
+    font-size: 3vw;
+  }
+
+  .Header-Circle {
+    height: 2vw;
+    width: 2vw;
+  }
+
+  .Register-Container {
+    height: auto;
+    padding: 8vw 0;
+    display: flex;
+    align-items: center;
+    height: 202vw;
+  }
+
+  .The-gradient-background {
+    width: 90vw;
+    top: -45vw;
+    height: 141vw;
+  }
+
+  .All-Div-reg-Form {
+    padding: 6vw;
+  }
+
+  .Slate-text-top-Form {
+    font-size: 5vw;
+  }
+
+  .Icon-Form {
+    font-size: 4vw;
+    padding: 2vw;
+  }
+
+  .The-Input,
+  .The-Button-Register {
+    width: 70vw;
+  }
+
+  .The-Login-link {
+    font-size: 3vw;
+  }
+}
+
+
+.Div-Link-Sider {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  padding: 1vw;
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.Div-Link-Sider.active {
+  background-color: var(--accent-primary);
+  color: black;
+  font-weight: bold;
+  border-radius: 1vw;
+  box-shadow: 0 0 10px var(--shadow-accent);
+}
+
+
+.Div-Link-Sider:hover {
+  background-color: var(--accent-primary-hover);
+  color: black;
+  border-radius: 1vw;
+
+}

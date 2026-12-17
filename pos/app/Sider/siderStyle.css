@@ -1,0 +1,351 @@
+@import "tailwindcss";
+
+
+.All-Content-Dash {
+    position: relative;
+    left: 17.9vw;
+}
+
+
+/* The-Sider */
+
+
+
+
+.Sider-Container {
+    background-color: var(--bg-sider);
+    color: var(--text-primary);
+    width: 17.9vw;
+    height: 70vw;
+    position: fixed;
+    border-right: solid 1px var(--border-color-light);
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+
+.All-In-Sider {
+    padding: 2.5vw;
+    display: flex;
+    flex-direction: column;
+    gap: 5vw;
+}
+
+.The-in-2-Sider {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 40vw;
+
+
+}
+
+.Div-Top-Sider {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+
+
+.The-Icon-Sider {
+    color: var(--accent-primary);
+    border: solid 1px var(--accent-primary);
+
+}
+
+.The-Border-Cirlce-Sider {
+    border: solid 1px var(--accent-primary);
+    padding: 1vw;
+    border-radius: 1vw;
+    animation: BorderCir 4s linear infinite;
+}
+
+
+@keyframes BorderCir {
+    0% {
+        box-shadow: 0 0 0 var(--accent-primary);
+    }
+
+    70% {
+        box-shadow: 0 0 30px var(--accent-primary);
+    }
+
+    100% {
+        box-shadow: 0 0 0 var(--accent-primary);
+    }
+}
+
+.SlatePOS-Text {
+    font-weight: bold;
+    font-size: 1.8vw;
+    color: var(--text-primary);
+}
+
+.The-Span-text-POS-Sider {
+    color: var(--accent-primary);
+}
+
+
+.Text-terminal {
+    color: var(--text-secondary);
+    font-size: 0.9vw;
+    letter-spacing: 1px;
+}
+
+
+
+
+
+
+
+.All-Div-link-Sider {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5vw;
+}
+
+
+
+.Div-Link-Sider {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    padding: 1vw;
+    color: var(--text-secondary);
+    transition: all 0.3s ease;
+}
+
+.Div-Link-Sider.active {
+    background-color: var(--accent-primary);
+    color: black;
+    font-weight: bold;
+    border-radius: 1vw;
+    box-shadow: 0 0 10px var(--shadow-accent);
+}
+
+
+.Div-Link-Sider:hover {
+    background-color: var(--accent-primary-hover);
+    color: black;
+    border-radius: 1vw;
+
+}
+
+
+
+
+
+
+.the-Link-Icon {
+    font-size: 1.5vw;
+}
+
+.The-Link-text {
+    font-size: 1.2vw
+}
+
+
+
+
+
+
+
+
+
+
+.Log-Out-Button {
+    margin-top: 5vw;
+    width: 0;
+    position: relative;
+    left: 2.6vw;
+    transition: all 0.3s;
+}
+
+.Div-LogOut:hover {
+    color: var(--accent-primary);
+}
+
+
+.Div-LogOut {
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.5vw;
+    font-size: 1.2vw;
+    color: var(--text-secondary);
+}
+
+
+@media (max-width: 768px) {
+
+    .Sider-Container {
+        background-color: var(--bg-sider);
+        color: var(--text-primary);
+        width: 40vw;
+        height: stretch;
+        position: fixed;
+        border-right: solid 1px var(--border-color-light);
+    }
+
+
+
+
+
+    .All-In-Sider {
+        padding: 5vw;
+        display: flex;
+        flex-direction: column;
+        gap: 15vw;
+    }
+
+    .The-in-2-Sider {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 40vw;
+
+
+    }
+
+    .Div-Top-Sider {
+        display: flex;
+        align-items: center;
+        gap: 3.3vw;
+    }
+
+
+
+    .The-Icon-Sider {
+        color: var(--accent-primary);
+        border: solid 1px var(--accent-primary);
+
+    }
+
+
+    .Header-Circle {
+        color: var(--accent-primary);
+        width: 2vw;
+        height: 2vw;
+    }
+
+    .The-Border-Cirlce-Sider {
+        border: solid 1px var(--accent-primary);
+        padding: 2vw;
+        border-radius: 1vw;
+        animation: BorderCir 4s linear infinite;
+    }
+
+
+    @keyframes BorderCir {
+        0% {
+            box-shadow: 0 0 0 var(--accent-primary);
+        }
+
+        70% {
+            box-shadow: 0 0 30px var(--accent-primary);
+        }
+
+        100% {
+            box-shadow: 0 0 0 var(--accent-primary);
+        }
+    }
+
+    .SlatePOS-Text {
+        font-weight: bold;
+        font-size: 4.3vw;
+        color: var(--text-primary);
+    }
+
+    .The-Span-text-POS-Sider {
+        color: var(--accent-primary);
+    }
+
+
+    .Text-terminal {
+        color: var(--text-secondary);
+        font-size: 2.1vw;
+        letter-spacing: 1px;
+    }
+
+
+
+
+
+
+
+    .All-Div-link-Sider {
+        display: flex;
+        flex-direction: column;
+        gap: 7vw;
+    }
+
+
+
+    .Div-Link-Sider {
+        display: flex;
+        align-items: center;
+        gap: 1vw;
+        padding: 1vw;
+        color: var(--text-secondary);
+        transition: all 0.3s ease;
+    }
+
+    .Div-Link-Sider.active {
+        background-color: var(--accent-primary);
+        color: black;
+        font-weight: bold;
+        border-radius: 1vw;
+        box-shadow: 0 0 10px var(--shadow-accent);
+    }
+
+
+    .Div-Link-Sider:hover {
+        background-color: var(--accent-primary-hover);
+        color: black;
+        border-radius: 1vw;
+
+    }
+
+
+
+
+
+
+    .the-Link-Icon {
+        font-size: 3.4vw;
+    }
+
+    .The-Link-text {
+        font-size: 3vw;
+    }
+
+
+
+
+
+
+
+
+
+
+    .Log-Out-Button {
+        margin-top: 15vw;
+        position: relative;
+        transition: all 0.3s;
+        left: 3.2px;
+    }
+
+    .Div-LogOut {
+        transition: all 0.3s;
+        display: flex;
+        align-items: center;
+        font-size: 3vw;
+        gap: 1vw;
+        position: relative;
+        left: 3vw;
+        color: var(--text-secondary);
+    }
+
+
+
+}
